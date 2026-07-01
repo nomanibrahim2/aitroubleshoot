@@ -1,0 +1,1 @@
+"""NetMind AI — Tests init."""

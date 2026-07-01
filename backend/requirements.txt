@@ -1,0 +1,71 @@
+# ============================================================
+# NetMind AI — Backend Dependencies
+# ============================================================
+
+# --- Core Framework ---
+fastapi==0.115.6
+email-validator>=2.0.0
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+httpx==0.28.1
+
+# --- Database ---
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.1
+greenlet==3.1.1
+
+# --- Cache & Message Broker ---
+redis==5.2.1
+celery[redis]==5.4.0
+
+# --- Authentication ---
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+
+# --- AI / LLM ---
+openai==1.58.1
+langchain==0.3.14
+langchain-openai==0.3.0
+langchain-community==0.3.14
+faiss-cpu==1.9.0.post1
+tiktoken==0.8.0
+
+# --- Network Analysis ---
+scapy==2.6.1
+networkx==3.4.2
+matplotlib==3.10.0
+
+# --- PDF Generation ---
+reportlab==4.2.5
+weasyprint==63.1
+
+# --- Monitoring ---
+prometheus-client==0.21.1
+prometheus-fastapi-instrumentator==7.0.2
+
+# --- Logging ---
+structlog==24.4.0
+python-json-logger==3.2.1
+
+# --- Utilities ---
+python-dotenv==1.0.1
+aiofiles==24.1.0
+pillow==11.1.0
+jinja2==3.1.5
+
+# --- Testing ---
+pytest==8.3.4
+pytest-asyncio==0.25.0
+pytest-cov==6.0.0
+pytest-mock==3.14.0
+httpx==0.28.1
+factory-boy==3.3.1
+faker==33.3.1
+
+# --- Code Quality ---
+ruff==0.8.6
+mypy==1.14.1

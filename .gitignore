@@ -1,0 +1,34 @@
+# --- Version Control Exclusions ---
+.env
+.env*.local
+*.log
+.DS_Store
+
+# --- Python Exclusions ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+dist/
+build/
+*.egg-info/
+
+# --- Node/Next Exclusions ---
+node_modules/
+.next/
+out/
+.docusaurus/
+.cache/
+
+# --- DB & Index Exclusions ---
+/backend/data/
+/backend/uploads/
+/backend/faiss_index*
+*.db
+*.sqlite
