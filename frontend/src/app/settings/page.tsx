@@ -194,6 +194,28 @@ export default function SettingsPage() {
               )}
             </div>
           </div>
+
+          {/* Features Configuration */}
+          <div className="mt-8 space-y-4 bg-slate-900 border border-slate-800 rounded-xl p-6">
+            <h4 className="font-bold text-slate-200 text-sm mb-3 flex items-center gap-2">
+              <ShieldAlert className="h-4.5 w-4.5 text-teal-400" />
+              Features & Integrations
+            </h4>
+            <p className="text-xs text-slate-450 leading-relaxed">
+              Manage optional integrations and experimental features for the NetMind AI platform.
+            </p>
+            
+            <div className="flex items-center justify-between p-4 bg-slate-950 border border-slate-800 rounded-lg">
+              <div>
+                <h5 className="text-sm font-bold text-slate-200">Model Context Protocol (MCP) Server</h5>
+                <p className="text-xs text-slate-450 mt-1">Enable the local MCP server to expose troubleshooting tools to external AI clients.</p>
+              </div>
+              <label className="relative inline-flex items-center cursor-pointer">
+                <input type="checkbox" className="sr-only peer" defaultChecked />
+                <div className="w-9 h-5 bg-slate-700 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-teal-500"></div>
+              </label>
+            </div>
+          </div>
         </main>
       </div>
     </div>
