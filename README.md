@@ -67,6 +67,7 @@ netmind-ai/
 4. **Linux & Windows Telemetry**: Decoders for `ip addr`, `netstat`, `iptables`, `ipconfig`, `route print`, and `nslookup` logs.
 5. **Config Comparators**: Side-by-side configuration state diff comparisons highlighting security breaches, routing changes, and firewall modifications.
 6. **Topology Map Visualization**: Live interactive node graphs rendered through React Flow mapping devices (routers, switches, servers, clients) and trunk connections.
+7. **MCP Server Integration**: Built-in Model Context Protocol (MCP) server enabling seamless integration of network troubleshooting capabilities with other AI assistants and clients.
 
 ---
 
